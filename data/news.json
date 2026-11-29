@@ -1,5 +1,18 @@
 [
   {
+    "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+    "url": "https://thenewstack.io/karpathy-claude-code-map/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg",
+    "excerpt": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy\u2026",
+    "date": "2026-11-28",
+    "fetched_at": "2026-11-29"
+  },
+  {
     "title": "Anthropic\u2019s Claude Ship tackles the pull request bottleneck created by AI coding agents",
     "url": "https://thenewstack.io/claude-ship-automated-approvals/",
     "source": "The New Stack",
