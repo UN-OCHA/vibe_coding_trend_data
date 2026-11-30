@@ -1,17 +1,5 @@
 [
   {
-    "id": "1302148",
-    "name": "Floot Payments ",
-    "tagline": "Take payments in apps you build in ChatGPT and Claude",
-    "producthunt_url": "https://www.producthunt.com/products/floot/launches/floot-payments?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/DP7N4LLA6MSIQI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 331,
-    "rating": 4.38,
-    "review_count": 21,
-    "thumbnail": "https://ph-files.imgix.net/b66f0961-7df0-4d63-82a4-b29d8084afdb.png?auto=format",
-    "launched": "2026-11-04T08:01:00Z"
-  },
-  {
     "id": "1312849",
     "name": "Miinify",
     "tagline": "Ship vibe-coded apps to Google Cloud Run with zero DevOps",
@@ -29,7 +17,7 @@
     "tagline": "Vibe-coded business apps that pass the security review",
     "producthunt_url": "https://www.producthunt.com/products/tooljet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/63XRNRXTZNRZ6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 97,
+    "votes": 98,
     "rating": 5.0,
     "review_count": 3,
     "thumbnail": "https://ph-files.imgix.net/bdb862d1-998a-479f-9433-5654672fe54a.jpeg?auto=format",

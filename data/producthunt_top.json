@@ -1,15 +1,27 @@
 [
   {
-    "id": "1302148",
-    "name": "Floot Payments ",
-    "tagline": "Take payments in apps you build in ChatGPT and Claude",
-    "producthunt_url": "https://www.producthunt.com/products/floot/launches/floot-payments?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/DP7N4LLA6MSIQI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 331,
-    "rating": 4.38,
-    "review_count": 21,
-    "thumbnail": "https://ph-files.imgix.net/b66f0961-7df0-4d63-82a4-b29d8084afdb.png?auto=format",
-    "launched": "2026-11-04T08:01:00Z"
+    "id": "1303130",
+    "name": "ExtraOrbital",
+    "tagline": "\u2726 Open bar databases, storage buckets & AI keys for agents",
+    "producthunt_url": "https://www.producthunt.com/products/extraorbital-deleted-1365752?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/JCNISXP62SHDGW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 189,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/9609ce15-c4d0-40a2-8077-e290159ff315.svg?auto=format",
+    "launched": "2026-11-26T08:01:00Z"
+  },
+  {
+    "id": "1333341",
+    "name": "NOVA",
+    "tagline": "Development to deployment, and everything after.",
+    "producthunt_url": "https://www.producthunt.com/products/nova-26?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/N6FCJPUJDB622K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 107,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/9fecebb0-f079-47f4-8f0a-864b2d50d40e.png?auto=format",
+    "launched": "2026-11-28T08:01:00Z"
   },
   {
     "id": "1322382",
@@ -17,19 +29,31 @@
     "tagline": "Vibe-coded business apps that pass the security review",
     "producthunt_url": "https://www.producthunt.com/products/tooljet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/63XRNRXTZNRZ6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 97,
+    "votes": 98,
     "rating": 5.0,
     "review_count": 3,
     "thumbnail": "https://ph-files.imgix.net/bdb862d1-998a-479f-9433-5654672fe54a.jpeg?auto=format",
     "launched": "2026-11-19T08:01:00Z"
   },
   {
+    "id": "1326568",
+    "name": "Plango",
+    "tagline": "Plango lets your AI agents work all night - safely",
+    "producthunt_url": "https://www.producthunt.com/products/plango?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/YBSB274ICF73IG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 93,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/aca91014-978c-4ce5-9194-0ddd52c6b85d.webp?auto=format",
+    "launched": "2026-11-23T08:01:00Z"
+  },
+  {
     "id": "1315082",
     "name": "CodeMesh",
     "tagline": "Cut AI coding costs by 90%",
-    "producthunt_url": "https://www.producthunt.com/products/codemesh-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/codemesh-2/launches/codemesh-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/THPHLVDAF75EJY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 86,
+    "votes": 88,
     "rating": 0.0,
     "review_count": 0,
     "thumbnail": "https://ph-files.imgix.net/c8c1b900-c6d0-4f16-9f35-52cb5c12f1f2.svg?auto=format",
@@ -39,7 +63,7 @@
     "id": "1313530",
     "name": "Oxagen",
     "tagline": "Mission control for agents to share + maintain context ",
-    "producthunt_url": "https://www.producthunt.com/products/oxagen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/oxagen/launches/oxagen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/4VQJDJJTI3XGY2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "votes": 86,
     "rating": 0.0,
@@ -48,16 +72,28 @@
     "launched": "2026-11-12T08:00:00Z"
   },
   {
-    "id": "1286399",
-    "name": "Coding Wrapped",
-    "tagline": "See how you really vibe code with Claude Code & Codex",
-    "producthunt_url": "https://www.producthunt.com/products/coding-wrapped/launches/coding-wrapped?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/VTLVFDME6KUUWC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 86,
+    "id": "1319132",
+    "name": "WispOS",
+    "tagline": "Free AI game maker with an app store that wants your games",
+    "producthunt_url": "https://www.producthunt.com/products/wispos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/ASH2BKEGSIO6K5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 71,
     "rating": 0.0,
     "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/83ab9213-6c5d-45a7-b9fb-e882c12d4a2f.png?auto=format",
-    "launched": "2026-10-31T07:01:00Z"
+    "thumbnail": "https://ph-files.imgix.net/4c0c8b51-e3bd-4bee-9034-65a6c3a19dbb.png?auto=format",
+    "launched": "2026-11-17T08:01:00Z"
+  },
+  {
+    "id": "1286728",
+    "name": "Ownkube",
+    "tagline": "Deploy apps from your coding agent with one prompt",
+    "producthunt_url": "https://www.producthunt.com/products/ownkube/launches/ownkube?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/2W3WGHHFBYJ6QI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 67,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/3b9059fd-e77c-46fb-a644-0cddaeb8f0ad.png?auto=format",
+    "launched": "2026-11-10T08:01:00Z"
   },
   {
     "id": "1302217",
@@ -70,18 +106,6 @@
     "review_count": 0,
     "thumbnail": "https://ph-files.imgix.net/d91f3b0e-ee27-436e-a5c9-7a21dd699ccf.svg?auto=format",
     "launched": "2026-11-05T08:01:00Z"
-  },
-  {
-    "id": "1286728",
-    "name": "Ownkube",
-    "tagline": "Deploy apps from your coding agent with one prompt",
-    "producthunt_url": "https://www.producthunt.com/products/ownkube?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/2W3WGHHFBYJ6QI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 64,
-    "rating": 0.0,
-    "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/3b9059fd-e77c-46fb-a644-0cddaeb8f0ad.png?auto=format",
-    "launched": "2026-11-10T08:01:00Z"
   },
   {
     "id": "1300309",
@@ -132,18 +156,6 @@
     "launched": "2026-11-06T08:01:00Z"
   },
   {
-    "id": "1300223",
-    "name": "Penthera",
-    "tagline": "Penthera: free elite cyber security agent for your site/app",
-    "producthunt_url": "https://www.producthunt.com/products/penthera/launches/penthera?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/ZAGRFZHK5P7M6D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 5,
-    "rating": 0.0,
-    "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/a19f7200-d34b-460b-8b4f-82e66b44a831.png?auto=format",
-    "launched": "2026-11-02T08:01:00Z"
-  },
-  {
     "id": "1312504",
     "name": "MySiteSure",
     "tagline": "The pre-ship site check built for vibe coders",
@@ -156,6 +168,18 @@
     "launched": "2026-11-19T08:01:00Z"
   },
   {
+    "id": "1326061",
+    "name": "SoreQen Code",
+    "tagline": "SoreQen Code : The AI coding Agent that checks its own work.",
+    "producthunt_url": "https://www.producthunt.com/products/soreqen-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/MEV2B6HAOMONFL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 3,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/a117a492-10eb-41d2-b9f5-e9a7258eea7c.svg?auto=format",
+    "launched": "2026-11-23T08:01:00Z"
+  },
+  {
     "id": "1312849",
     "name": "Miinify",
     "tagline": "Ship vibe-coded apps to Google Cloud Run with zero DevOps",
@@ -166,6 +190,18 @@
     "review_count": 11,
     "thumbnail": "https://ph-files.imgix.net/546027a1-60e4-42e5-8f90-f5076c2651b0.png?auto=format",
     "launched": "2026-11-20T08:01:00Z"
+  },
+  {
+    "id": "1321910",
+    "name": "Oddities",
+    "tagline": "A small collection of oddities for creative people.",
+    "producthunt_url": "https://www.producthunt.com/products/oddities?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/MYPHWDG42ARRXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 3,
+    "rating": 0.0,
+    "review_count": 0,
+    "thumbnail": "https://ph-files.imgix.net/69396708-bd55-41bc-ae0d-873eb670d46c.png?auto=format",
+    "launched": "2026-11-19T08:01:00Z"
   },
   {
     "id": "1313912",
@@ -192,51 +228,15 @@
     "launched": "2026-11-16T08:01:00Z"
   },
   {
-    "id": "1306007",
-    "name": "PathToShip",
-    "tagline": "Find out if your AI-built app is production-ready",
-    "producthunt_url": "https://www.producthunt.com/products/pathtoship?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/YQP2V5H26SLKOL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 3,
-    "rating": 0.0,
-    "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/61e2afc5-a625-4e16-89a6-1921aed0518f.png?auto=format",
-    "launched": "2026-11-10T08:01:00Z"
-  },
-  {
     "id": "1310371",
     "name": "OpenKeel",
     "tagline": "Free security check and fixes for vibe coded apps",
-    "producthunt_url": "https://www.producthunt.com/products/openkeel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/openkeel/launches/openkeel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/D5FV2DJ4LIJTKV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "votes": 3,
     "rating": 0.0,
     "review_count": 0,
     "thumbnail": "https://ph-files.imgix.net/07378688-13a8-4473-b4f9-0c4755a79445.png?auto=format",
     "launched": "2026-11-10T08:01:00Z"
-  },
-  {
-    "id": "1306912",
-    "name": "Unit 7",
-    "tagline": "Open-source backend developer your AI agent never had",
-    "producthunt_url": "https://www.producthunt.com/products/unit-7/launches/unit-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/CSKUW2NJGG34D6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 3,
-    "rating": 0.0,
-    "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/794cdb1b-27bc-4c0c-88d1-f75eea6ed285.png?auto=format",
-    "launched": "2026-11-07T08:01:00Z"
-  },
-  {
-    "id": "1325403",
-    "name": "CHERMO",
-    "tagline": "Turn your photos and inside jokes into a page you can gift",
-    "producthunt_url": "https://www.producthunt.com/products/chermo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/LE5S5X6T6LKJJB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 2,
-    "rating": 0.0,
-    "review_count": 0,
-    "thumbnail": "https://ph-files.imgix.net/fc0f25b6-1988-4db0-ab97-1ad9b29527d5.png?auto=format",
-    "launched": "2026-11-22T08:00:00Z"
   }
 ]
