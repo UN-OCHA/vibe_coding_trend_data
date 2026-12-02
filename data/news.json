@@ -1,5 +1,44 @@
 [
   {
+    "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+    "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/7caa9234-ubaid-e-alyafizi-f1n95dhtrpg-unsplash-1024x768.jpg",
+    "excerpt": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The\u2026",
+    "date": "2026-12-01",
+    "fetched_at": "2026-12-02"
+  },
+  {
+    "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+    "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/41803776-greg-daines-rgax9iqpwmy-unsplash-1024x725.png",
+    "excerpt": "Cursor, one of the most prominent players in AI coding, is no more \u2014 in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting\u2026",
+    "date": "2026-12-01",
+    "fetched_at": "2026-12-02"
+  },
+  {
+    "title": "Deployment throughput shows where AI coding gains stall",
+    "url": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/5d593ecf-beatriz-camaleao-0gioxx3xbwi-unsplash-1024x648.jpg",
+    "excerpt": "Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in The post Deployment\u2026",
+    "date": "2026-12-01",
+    "fetched_at": "2026-12-02"
+  },
+  {
     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
     "source": "TechCrunch AI",
