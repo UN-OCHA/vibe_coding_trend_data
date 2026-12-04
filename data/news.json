@@ -13,6 +13,59 @@
     "fetched_at": "2026-12-03"
   },
   {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Industry",
+      "Risks"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+    "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "date": "2026-12-03",
+    "fetched_at": "2026-12-04"
+  },
+  {
+    "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+    "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg",
+    "excerpt": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway The post Vercel lets Claude\u2026",
+    "date": "2026-12-03",
+    "fetched_at": "2026-12-04"
+  },
+  {
+    "title": "Nvidia\u2019s next Nemotron models are built for coding agents that never clock out",
+    "url": "https://thenewstack.io/nvidia-nemotron-4-models/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/03/96089bb1-nvidia-nemotron-coalition-image-nvidia-gtc26-1024x576.png",
+    "excerpt": "Nvidia\u2019s Nemotron 4 Super arrives in early 2027 for long-running coding agents. Here\u2019s what it promises, what the leaks said, and what went into building it\u2026",
+    "date": "2026-12-03",
+    "fetched_at": "2026-12-04"
+  },
+  {
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "source": "The Hacker News",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+    "excerpt": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm\u2026",
+    "date": "2026-12-03",
+    "fetched_at": "2026-12-04"
+  },
+  {
     "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
     "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
     "source": "The New Stack",
