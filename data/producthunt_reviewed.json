@@ -1,9 +1,21 @@
 [
   {
+    "id": "1306836",
+    "name": "Google Antigravity",
+    "tagline": "Google's coding agents in your IDE, terminal and desktop",
+    "producthunt_url": "https://www.producthunt.com/products/google-antigravity/launches/google-antigravity-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/CL6V3GXMJC3GYV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 2,
+    "rating": 4.73,
+    "review_count": 30,
+    "thumbnail": "https://ph-files.imgix.net/64f05fed-5478-434e-b175-80b218391f8c.png?auto=format",
+    "launched": "2026-11-07T08:01:00Z"
+  },
+  {
     "id": "1312849",
     "name": "Miinify",
     "tagline": "Ship vibe-coded apps to Google Cloud Run with zero DevOps",
-    "producthunt_url": "https://www.producthunt.com/products/miinify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/miinify/launches/miinify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/TARAO7K4REPDVX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "votes": 3,
     "rating": 4.8,
@@ -12,12 +24,24 @@
     "launched": "2026-11-20T08:01:00Z"
   },
   {
+    "id": "1331877",
+    "name": "GenVibe",
+    "tagline": "Describe your app. Get it live, with everything built in.",
+    "producthunt_url": "https://www.producthunt.com/products/genvibe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/4MUX65UKKCR7HX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 4,
+    "rating": 5.0,
+    "review_count": 4,
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/efa006d0-2141-4e8a-a61e-92f4c0fb4cb1/f8874dff8cbe6de30a95043614a06ce8293f5832200d953c04e284b4699d2919.png?auto=format",
+    "launched": "2026-11-30T08:00:00Z"
+  },
+  {
     "id": "1322382",
     "name": "ToolJet",
     "tagline": "Vibe-coded business apps that pass the security review",
-    "producthunt_url": "https://www.producthunt.com/products/tooljet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/tooljet/launches/tooljet-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/63XRNRXTZNRZ6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 98,
+    "votes": 99,
     "rating": 5.0,
     "review_count": 3,
     "thumbnail": "https://ph-files.imgix.net/bdb862d1-998a-479f-9433-5654672fe54a.jpeg?auto=format",
@@ -27,7 +51,7 @@
     "id": "1318425",
     "name": "Lumexa AI",
     "tagline": "Autonomous Software Development, Backed by Humans",
-    "producthunt_url": "https://www.producthunt.com/products/lumexa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/lumexa-ai/launches/lumexa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/CHGZQJGZLT2AM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "votes": 3,
     "rating": 5.0,
