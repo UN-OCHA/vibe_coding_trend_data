@@ -1,5 +1,31 @@
 [
   {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Industry"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+    "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-07"
+  },
+  {
+    "title": "Try again, please: Why coding agents should go back and check their work.",
+    "url": "https://thenewstack.io/coding-agents-try-again/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/9f1f6bac-prakasit-khuansuwan-1024x768.jpg",
+    "excerpt": "If at first you don\u2019t succeed, try, try again. It\u2019s a saying so old that nobody is quite sure who The post Try again, please: Why coding agents should go back\u2026",
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-07"
+  },
+  {
     "title": "Ghostty\u2019s creator built a terminal that keeps AI coding agents running after you disconnect",
     "url": "https://thenewstack.io/rex-terminal-coding-agents/",
     "source": "The New Stack",
