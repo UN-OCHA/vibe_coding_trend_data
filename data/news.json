@@ -1,5 +1,31 @@
 [
   {
+    "title": "Devin is no longer just a coding agent \u2014 now it hacks software, too",
+    "url": "https://thenewstack.io/cognition-devin-red-teaming/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/c4964e39-getty-images-ltpb_winc3y-unsplash-1024x660.jpg",
+    "excerpt": "Cognition on Monday launched Devin Red Teaming, a managed penetration testing service that uses swarms of autonomous coding agents to The post Devin is no\u2026",
+    "date": "2026-12-07",
+    "fetched_at": "2026-12-08"
+  },
+  {
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "source": "Anthropic Research",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+    "excerpt": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn\u2019t\u2026",
+    "date": "2026-12-07",
+    "fetched_at": "2026-12-08"
+  },
+  {
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "source": "TechCrunch AI",
