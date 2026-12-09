@@ -1,5 +1,44 @@
 [
   {
+    "title": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests",
+    "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+    "excerpt": "Anthropic wants developers to take a fresh look at the code they\u2019ve wrapped around Claude and test which workarounds still The post Anthropic cut over 80% of\u2026",
+    "date": "2026-12-08",
+    "fetched_at": "2026-12-09"
+  },
+  {
+    "title": "AI coding agents are forcing us to automate verification",
+    "url": "https://thenewstack.io/automate-ai-agent-verification/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/d7149f29-alim-yf3gnhsxtzq-unsplash-1024x657.jpg",
+    "excerpt": "An AI coding agent can write a feature and push it to a branch before you\u2019ve finished your coffee. That The post AI coding agents are forcing us to automate\u2026",
+    "date": "2026-12-08",
+    "fetched_at": "2026-12-09"
+  },
+  {
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "source": "The Hacker News",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+    "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a\u2026",
+    "date": "2026-12-08",
+    "fetched_at": "2026-12-09"
+  },
+  {
     "title": "Devin is no longer just a coding agent \u2014 now it hacks software, too",
     "url": "https://thenewstack.io/cognition-devin-red-teaming/",
     "source": "The New Stack",
