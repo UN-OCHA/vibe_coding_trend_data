@@ -1,5 +1,44 @@
 [
   {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Industry"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
+    "excerpt": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "date": "2026-12-09",
+    "fetched_at": "2026-12-10"
+  },
+  {
+    "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+    "url": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/a5d333d6-stephen-phillips-hostreviews-co-uk-ae0ix-blcjc-unsplash-1024x683.jpg",
+    "excerpt": "JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI The post Slack is becoming\u2026",
+    "date": "2026-12-09",
+    "fetched_at": "2026-12-10"
+  },
+  {
+    "title": "The 5 levels of AI coding agent autonomy end at verification",
+    "url": "https://thenewstack.io/ai-coding-agent-autonomy/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/a9b28588-osarugue-igbinoba-t_yhxpigu78-unsplash-1024x576.jpg",
+    "excerpt": "Every team running AI coding agents ends up asking the same question: how much can we let this thing do The post The 5 levels of AI coding agent autonomy end\u2026",
+    "date": "2026-12-09",
+    "fetched_at": "2026-12-10"
+  },
+  {
     "title": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests",
     "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
     "source": "The New Stack",
