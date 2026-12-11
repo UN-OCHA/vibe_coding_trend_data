@@ -1,5 +1,70 @@
 [
   {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Industry"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+    "excerpt": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "date": "2026-12-10",
+    "fetched_at": "2026-12-11"
+  },
+  {
+    "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+    "url": "https://thenewstack.io/claude-code-bun-aot/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg",
+    "excerpt": "Anthropic has started compiling Claude Code straight to machine code, using a Bun compiler that isn\u2019t in any stable release The post Anthropic found a way to\u2026",
+    "date": "2026-12-10",
+    "fetched_at": "2026-12-11"
+  },
+  {
+    "title": "Your test suite got outpaced by AI coding agents: Here is how to catch up.",
+    "url": "https://thenewstack.io/ai-agents-outpacing-testing/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/10/040396f0-rohit-choudhari-qbftawsipsq-unsplash-1024x576.jpg",
+    "excerpt": "Take a team with an e-commerce app and about 200 automated tests: unit, integration, API, and a reasonable set of The post Your test suite got outpaced by AI\u2026",
+    "date": "2026-12-10",
+    "fetched_at": "2026-12-11"
+  },
+  {
+    "title": "Proton takes on Claude Code with Lumo Code, a \u201cprivacy-first\u201d open-source coding agent",
+    "url": "https://thenewstack.io/proton-lumo-code-privacy/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png",
+    "excerpt": "If there\u2019s one thing the software development realm doesn\u2019t lack, it\u2019s AI coding agents. From Anthropic\u2019s Claude Code and OpenAI\u2019s The post Proton takes on\u2026",
+    "date": "2026-12-10",
+    "fetched_at": "2026-12-11"
+  },
+  {
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "source": "The Hacker News",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhko0z3lSrYJ4YOdLxJpTCcgvHnXGUVshQnkJXRa9xKe9dRG3ZhmCMaoLCuYEL1Xz3iM3VI5uLR30GmgO8ZQ_GR173PdlV9aBlkHtWOZnkQurFAwMvyXbZp2sBEz-Ze_HHqHGvhwd-nWTunvMa-jHDdwt7mKLG2y1STGoYCdXTjtRe70d45FlYHZPd1gVEE/s1600/opencode.png",
+    "excerpt": "Microsoft ha\u0219 disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate\u2026",
+    "date": "2026-12-10",
+    "fetched_at": "2026-12-11"
+  },
+  {
     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
     "source": "TechCrunch AI",
