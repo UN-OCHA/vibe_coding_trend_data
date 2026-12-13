@@ -5,8 +5,8 @@
     "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
     "thumbnail": "https://i.ytimg.com/vi/h4tHDFCPmQE/mqdefault.jpg",
     "published": "2026-11-23",
-    "views": 1509919,
-    "views_per_day": 83884.4,
+    "views": 1540236,
+    "views_per_day": 81065.1,
     "categories": [
       "Uncategorized"
     ],
@@ -18,8 +18,8 @@
     "url": "https://www.youtube.com/watch?v=K8lVHiFnN2A",
     "thumbnail": "https://i.ytimg.com/vi/K8lVHiFnN2A/mqdefault.jpg",
     "published": "2026-10-18",
-    "views": 1509149,
-    "views_per_day": 27947.2,
+    "views": 1517266,
+    "views_per_day": 27586.7,
     "categories": [
       "Uncategorized"
     ],
@@ -31,8 +31,8 @@
     "url": "https://www.youtube.com/watch?v=95bp9ehWCiU",
     "thumbnail": "https://i.ytimg.com/vi/95bp9ehWCiU/mqdefault.jpg",
     "published": "2026-11-02",
-    "views": 1060887,
-    "views_per_day": 27202.2,
+    "views": 1061115,
+    "views_per_day": 26527.9,
     "categories": [
       "Uncategorized"
     ],
@@ -44,8 +44,8 @@
     "url": "https://www.youtube.com/watch?v=NCxbzbwBHzI",
     "thumbnail": "https://i.ytimg.com/vi/NCxbzbwBHzI/mqdefault.jpg",
     "published": "2026-10-16",
-    "views": 1055878,
-    "views_per_day": 18855.0,
+    "views": 1056190,
+    "views_per_day": 18529.6,
     "categories": [
       "Uncategorized"
     ],
@@ -57,8 +57,8 @@
     "url": "https://www.youtube.com/watch?v=pVIZCMRgbtk",
     "thumbnail": "https://i.ytimg.com/vi/pVIZCMRgbtk/mqdefault.jpg",
     "published": "2026-11-11",
-    "views": 143828,
-    "views_per_day": 4794.3,
+    "views": 144566,
+    "views_per_day": 4663.4,
     "categories": [
       "Uncategorized"
     ],
@@ -70,21 +70,8 @@
     "url": "https://www.youtube.com/watch?v=kBC55OvJ6Fo",
     "thumbnail": "https://i.ytimg.com/vi/kBC55OvJ6Fo/mqdefault.jpg",
     "published": "2026-10-19",
-    "views": 227427,
-    "views_per_day": 4291.1,
-    "categories": [
-      "Uncategorized"
-    ],
-    "humanitarian_relevant": false
-  },
-  {
-    "title": "Vibe Coding ile uygulama yap\u0131p para kazanmak!",
-    "channel": "Selman Bozk\u0131r",
-    "url": "https://www.youtube.com/watch?v=8G95Sg1GEgE",
-    "thumbnail": "https://i.ytimg.com/vi/8G95Sg1GEgE/mqdefault.jpg",
-    "published": "2026-12-06",
-    "views": 20449,
-    "views_per_day": 4089.8,
+    "views": 227939,
+    "views_per_day": 4221.1,
     "categories": [
       "Uncategorized"
     ],
@@ -96,8 +83,8 @@
     "url": "https://www.youtube.com/watch?v=aGzjjdas0xU",
     "thumbnail": "https://i.ytimg.com/vi/aGzjjdas0xU/mqdefault.jpg",
     "published": "2026-10-22",
-    "views": 132305,
-    "views_per_day": 2646.1,
+    "views": 132475,
+    "views_per_day": 2597.5,
     "categories": [
       "Uncategorized"
     ],
@@ -109,8 +96,21 @@
     "url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
     "thumbnail": "https://i.ytimg.com/vi/H2tmNDX9FnQ/mqdefault.jpg",
     "published": "2026-11-19",
-    "views": 16817,
-    "views_per_day": 764.4,
+    "views": 16917,
+    "views_per_day": 735.5,
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false
+  },
+  {
+    "title": "People Behind Innovation - Make AI real with Capgemini: vibe coding from trends to impact",
+    "channel": "Capgemini",
+    "url": "https://www.youtube.com/watch?v=GI-EpMfV-tY",
+    "thumbnail": "https://i.ytimg.com/vi/GI-EpMfV-tY/mqdefault.jpg",
+    "published": "2026-11-08",
+    "views": 8849,
+    "views_per_day": 260.3,
     "categories": [
       "Uncategorized"
     ],

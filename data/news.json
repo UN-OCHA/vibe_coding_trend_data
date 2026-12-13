@@ -1,5 +1,18 @@
 [
   {
+    "title": "OpenAI\u2019s new coding agent is nearly 70% more likely to ignore warnings in tests",
+    "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
+    "source": "The New Stack",
+    "categories": [
+      "Risks"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/2caedb86-igor-omilaev-hjfs6ufkhoy-unsplash-1024x683.jpg",
+    "excerpt": "OpenAI\u2019s newest coding model is better at pushing through obstacles to finish a job, but the company\u2019s own evaluations show The post OpenAI\u2019s new coding agent\u2026",
+    "date": "2026-12-12",
+    "fetched_at": "2026-12-13"
+  },
+  {
     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
     "source": "TechCrunch AI",
