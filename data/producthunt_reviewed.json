@@ -1,17 +1,5 @@
 [
   {
-    "id": "1306836",
-    "name": "Google Antigravity",
-    "tagline": "Google's coding agents in your IDE, terminal and desktop",
-    "producthunt_url": "https://www.producthunt.com/products/google-antigravity/launches/google-antigravity-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/CL6V3GXMJC3GYV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 2,
-    "rating": 4.73,
-    "review_count": 30,
-    "thumbnail": "https://ph-files.imgix.net/64f05fed-5478-434e-b175-80b218391f8c.png?auto=format",
-    "launched": "2026-11-07T08:01:00Z"
-  },
-  {
     "id": "1312849",
     "name": "Miinify",
     "tagline": "Ship vibe-coded apps to Google Cloud Run with zero DevOps",
@@ -22,6 +10,18 @@
     "review_count": 11,
     "thumbnail": "https://ph-files.imgix.net/546027a1-60e4-42e5-8f90-f5076c2651b0.png?auto=format",
     "launched": "2026-11-20T08:01:00Z"
+  },
+  {
+    "id": "1344231",
+    "name": "Buffy by Freebuff",
+    "tagline": "Your 100% free, unlimited personal AI assistant",
+    "producthunt_url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 599,
+    "rating": 4.4,
+    "review_count": 10,
+    "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
+    "launched": "2026-12-08T08:01:00Z"
   },
   {
     "id": "1331877",
@@ -58,5 +58,17 @@
     "review_count": 3,
     "thumbnail": "https://ph-files.imgix.net/a8bc6142-84d3-4e02-89cb-b993d4685eff.jpeg?auto=format",
     "launched": "2026-11-16T08:01:00Z"
+  },
+  {
+    "id": "1348276",
+    "name": "CodeYam Editor",
+    "tagline": "Turn Claude Code or Codex into a free software factory",
+    "producthunt_url": "https://www.producthunt.com/products/codeyam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/AIVJO7JCBZKS7X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 11,
+    "rating": 5.0,
+    "review_count": 1,
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9c96b25a-2ad0-4f6e-8750-b4ed6480b47d/2c2ef25d628a7dd40a434b0a3451788fbed9f295c5755c4890fe537f3b0b175e.png?auto=format",
+    "launched": "2026-12-10T08:01:00Z"
   }
 ]
