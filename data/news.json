@@ -1,5 +1,44 @@
 [
   {
+    "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
+    "url": "https://thenewstack.io/opencode-persistent-javascript-repl/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/5fa34357-alexander-mils-wmyekb1-xq4-unsplash-1024x576.jpg",
+    "excerpt": "An AI coding agent working through a stubborn bug can end up writing the same JavaScript helper several times during The post OpenCode wants to stop AI coding\u2026",
+    "date": "2026-12-14",
+    "fetched_at": "2026-12-15"
+  },
+  {
+    "title": "\u201cMainstream harnesses have grown heavy\u201d: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+    "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/d0a377ca-landscape-illustration-1024x576.jpg",
+    "excerpt": "Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself? The post \u201cMainstream harnesses have grown heavy\u201d\u2026",
+    "date": "2026-12-14",
+    "fetched_at": "2026-12-15"
+  },
+  {
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "source": "The Hacker News",
+    "categories": [
+      "Risks"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+    "excerpt": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with\u2026",
+    "date": "2026-12-14",
+    "fetched_at": "2026-12-15"
+  },
+  {
     "title": "OpenAI\u2019s new coding agent is nearly 70% more likely to ignore warnings in tests",
     "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
     "source": "The New Stack",
