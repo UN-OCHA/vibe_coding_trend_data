@@ -1,5 +1,44 @@
 [
   {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+    "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "date": "2026-12-15",
+    "fetched_at": "2026-12-16"
+  },
+  {
+    "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+    "url": "https://thenewstack.io/github-noodles-coding-agents/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/c1db49b1-oleg-ivanov-w58xev2ji5u-unsplash-1-1024x683.jpg",
+    "excerpt": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up\u2026",
+    "date": "2026-12-15",
+    "fetched_at": "2026-12-16"
+  },
+  {
+    "title": "AI coding agents keep hammering live APIs; LocalStack has a local fix",
+    "url": "https://thenewstack.io/localstack-saas-application-emulators/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/dcbc279a-ayush-kumar-1024x731.jpg",
+    "excerpt": "LocalStack styles itself as a local cloud development specialist. A slightly tautological term, we can define local cloud in this The post AI coding agents\u2026",
+    "date": "2026-12-15",
+    "fetched_at": "2026-12-16"
+  },
+  {
     "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
     "url": "https://thenewstack.io/opencode-persistent-javascript-repl/",
     "source": "The New Stack",
