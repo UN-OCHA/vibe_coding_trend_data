@@ -1,5 +1,18 @@
 [
   {
+    "title": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch",
+    "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg",
+    "excerpt": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how\u2026",
+    "date": "2026-12-19",
+    "fetched_at": "2026-12-20"
+  },
+  {
     "title": "Perplexity\u2019s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
     "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
     "source": "The New Stack",
