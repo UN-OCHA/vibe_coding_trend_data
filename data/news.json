@@ -1,5 +1,18 @@
 [
   {
+    "title": "Bun 1.5: the compiler behind Claude Code\u2019s 40% memory cut opens to everyone",
+    "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png",
+    "excerpt": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind\u2026",
+    "date": "2026-12-20",
+    "fetched_at": "2026-12-21"
+  },
+  {
     "title": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch",
     "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
     "source": "The New Stack",
