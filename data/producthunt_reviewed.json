@@ -1,5 +1,17 @@
 [
   {
+    "id": "1344231",
+    "name": "Buffy by Freebuff",
+    "tagline": "Your 100% free, unlimited personal AI assistant",
+    "producthunt_url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 696,
+    "rating": 4.54,
+    "review_count": 13,
+    "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
+    "launched": "2026-12-08T08:01:00Z"
+  },
+  {
     "id": "1312849",
     "name": "Miinify",
     "tagline": "Ship vibe-coded apps to Google Cloud Run with zero DevOps",
@@ -12,22 +24,10 @@
     "launched": "2026-11-20T08:01:00Z"
   },
   {
-    "id": "1344231",
-    "name": "Buffy by Freebuff",
-    "tagline": "Your 100% free, unlimited personal AI assistant",
-    "producthunt_url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 599,
-    "rating": 4.4,
-    "review_count": 10,
-    "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
-    "launched": "2026-12-08T08:01:00Z"
-  },
-  {
     "id": "1331877",
     "name": "GenVibe",
     "tagline": "Describe your app. Get it live, with everything built in.",
-    "producthunt_url": "https://www.producthunt.com/products/genvibe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "producthunt_url": "https://www.producthunt.com/products/genvibe/launches/genvibe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/4MUX65UKKCR7HX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "votes": 4,
     "rating": 5.0,
@@ -36,28 +36,16 @@
     "launched": "2026-11-30T08:00:00Z"
   },
   {
-    "id": "1322382",
-    "name": "ToolJet",
-    "tagline": "Vibe-coded business apps that pass the security review",
-    "producthunt_url": "https://www.producthunt.com/products/tooljet/launches/tooljet-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/63XRNRXTZNRZ6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 99,
-    "rating": 5.0,
+    "id": "1354525",
+    "name": "Free AI pentest for Replit, Claude Code",
+    "tagline": "1-Prompt Security + Fixes for Replit (and other vibe tools)",
+    "producthunt_url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/COX5GSNOUPISY3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 115,
+    "rating": 4.33,
     "review_count": 3,
-    "thumbnail": "https://ph-files.imgix.net/bdb862d1-998a-479f-9433-5654672fe54a.jpeg?auto=format",
-    "launched": "2026-11-19T08:01:00Z"
-  },
-  {
-    "id": "1318425",
-    "name": "Lumexa AI",
-    "tagline": "Autonomous Software Development, Backed by Humans",
-    "producthunt_url": "https://www.producthunt.com/products/lumexa-ai/launches/lumexa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "website": "https://www.producthunt.com/r/CHGZQJGZLT2AM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 3,
-    "rating": 5.0,
-    "review_count": 3,
-    "thumbnail": "https://ph-files.imgix.net/a8bc6142-84d3-4e02-89cb-b993d4685eff.jpeg?auto=format",
-    "launched": "2026-11-16T08:01:00Z"
+    "thumbnail": "https://ph-files.imgix.net/9ea706b8-6799-472d-8be9-b4ffa35ffb99.gif?auto=format",
+    "launched": "2026-12-17T08:01:00Z"
   },
   {
     "id": "1348276",
@@ -65,10 +53,22 @@
     "tagline": "Turn Claude Code or Codex into a free software factory",
     "producthunt_url": "https://www.producthunt.com/products/codeyam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
     "website": "https://www.producthunt.com/r/AIVJO7JCBZKS7X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
-    "votes": 11,
+    "votes": 12,
     "rating": 5.0,
     "review_count": 1,
     "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9c96b25a-2ad0-4f6e-8750-b4ed6480b47d/2c2ef25d628a7dd40a434b0a3451788fbed9f295c5755c4890fe537f3b0b175e.png?auto=format",
     "launched": "2026-12-10T08:01:00Z"
+  },
+  {
+    "id": "1339530",
+    "name": "Grok Build",
+    "tagline": "Cursor is now Grok Build, rewritten from scratch",
+    "producthunt_url": "https://www.producthunt.com/products/grok-build/launches/grok-build-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "website": "https://www.producthunt.com/r/W6L6QI3RHQRGJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Vibe+Coding+Dashboard+%28ID%3A+297005%29",
+    "votes": 198,
+    "rating": 5.0,
+    "review_count": 1,
+    "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/847e5c0a-ba6c-414b-b8fc-f6d5645b7427/37f79355403f8d6ec6ece8d7f628c8841db3bd99d6e08bf8d63ccf892ce30596.png?auto=format",
+    "launched": "2026-12-03T08:00:00Z"
   }
 ]
