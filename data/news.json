@@ -1,5 +1,44 @@
 [
   {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+    "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "date": "2026-12-22",
+    "fetched_at": "2026-12-23"
+  },
+  {
+    "title": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught",
+    "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+    "source": "The New Stack",
+    "categories": [
+      "Industry"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/e7811f24-allison-saeng-tjkcnr1nqzo-unsplash-1024x576.jpg",
+    "excerpt": "Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google\u2026",
+    "date": "2026-12-22",
+    "fetched_at": "2026-12-23"
+  },
+  {
+    "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+    "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/970aaec5-torn-paper-collage-with-a-cline-logo-1024x576.png",
+    "excerpt": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it\u2026",
+    "date": "2026-12-22",
+    "fetched_at": "2026-12-23"
+  },
+  {
     "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
     "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
     "source": "The New Stack",
