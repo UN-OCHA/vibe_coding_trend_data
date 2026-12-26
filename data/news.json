@@ -1,5 +1,31 @@
 [
   {
+    "title": "An AI coding agent was asked to debug a failing Ruby test \u2014 it debugged the wrong program instead",
+    "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg",
+    "excerpt": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent\u2019s shell tool waits for The post An AI coding agent was asked to\u2026",
+    "date": "2026-12-25",
+    "fetched_at": "2026-12-26"
+  },
+  {
+    "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+    "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/25f183b8-screenshot-tool-20261225112757-1024x576.png",
+    "excerpt": "Earendil\u2019s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post\u2026",
+    "date": "2026-12-25",
+    "fetched_at": "2026-12-26"
+  },
+  {
     "title": "Hyrum\u2019s law: When AI coding choices become dependencies",
     "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
     "source": "The New Stack",
