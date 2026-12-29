@@ -1,5 +1,18 @@
 [
   {
+    "title": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+    "url": "https://thenewstack.io/claude-generated-ci-checks/",
+    "source": "The New Stack",
+    "categories": [
+      "Uncategorized"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-1024x683.jpg",
+    "excerpt": "Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that The post Claude Code\u2019s creator asked AI\u2026",
+    "date": "2026-12-28",
+    "fetched_at": "2026-12-29"
+  },
+  {
     "title": "An AI coding agent was asked to debug a failing Ruby test \u2014 it debugged the wrong program instead",
     "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
     "source": "The New Stack",
