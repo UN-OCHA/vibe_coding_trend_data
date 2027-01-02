@@ -1,5 +1,18 @@
 [
   {
+    "title": "A researcher typed \u201chi\u201d into OpenAI\u2019s Codex \u2014 and seven private credentials left his computer",
+    "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+    "source": "The New Stack",
+    "categories": [
+      "Research"
+    ],
+    "humanitarian_relevant": false,
+    "image": "https://cdn.thenewstack.io/media/2027/01/0fe63065-summertime-flag-yrygcv8nffq-unsplash-1024x737.jpg",
+    "excerpt": "OpenAI has started to delete over six months\u2019 worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed\u2026",
+    "date": "2027-01-01",
+    "fetched_at": "2027-01-02"
+  },
+  {
     "title": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
     "url": "https://thenewstack.io/claude-generated-ci-checks/",
     "source": "The New Stack",
